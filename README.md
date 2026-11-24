@@ -1,4 +1,4 @@
-# ¡Hola! Soy Adriana 👋
+# ¡Me presento! Soy Adriana 👋
 
 ### Data Analyst | Marketing Analytics & Customer Experience
 
