@@ -1,47 +1,57 @@
 # ¡Me presento! Soy Adriana 👋
 
-### Data Analyst | Marketing Analytics & Customer Experience
+### Data Analyst | Product, Pricing & Marketing Analytics | Python · SQL · Power BI
 
-Analizo datos para entender el comportamiento de clientes y mercados, detectar oportunidades y convertir hallazgos en recomendaciones útiles para el negocio. Combino análisis, visualización y storytelling para comunicar resultados de forma clara.
+Analizo datos para entender el comportamiento de clientes, optimizar estrategias de precios (*pricing*) y mejorar la eficiencia operativa. Combino análisis estadístico, *machine learning* y visualización ejecutiva para convertir datos complejos en recomendaciones claras orientadas a negocio, producto y *e-commerce*.
+
+---
 
 ## 👩‍💻 Sobre mí
 
-- Análisis de datos con enfoque comercial y de experiencia del cliente.
-- Exploración de datos, segmentación y clustering con Python.
-- Análisis de campañas, demanda y comportamiento del cliente.
-- Visualización de información para facilitar la toma de decisiones.
-- Interés en seguir creciendo en análisis avanzado y automatización.
+* **Enfoque de Negocio:** Especializada en *Pricing Analytics*, ciclo de vida de producto, experiencia de cliente (*CX*) y optimización de operaciones.
+* **Analítica Avanzada y ML:** Experiencia en segmentación (*K-Means*), modelado predictivo (regresión lineal y logística), análisis de redes y simulaciones de inventario (*Montecarlo*).
+* **De los Datos a la Decisión:** Desarrollo de análisis *end-to-end* (extracción vía API/web, limpieza, modelado en SQL/Python y *storytelling* visual).
 
-## 🧰 Herramientas
+---
 
-| Área | Herramientas |
+## 🧰 Stack Tecnológico y Competencias
+
+| Área | Herramientas y Librerías |
 | :--- | :--- |
-| Programación y análisis | Python, SQL, Scikit-learn |
-| Bases de datos | PostgreSQL, DBeaver |
-| Visualización | Plotly, Seaborn, Matplotlib |
-| Hojas de cálculo | Microsoft Excel |
+| **Programación y ML** | Python (`pandas`, `numpy`, `scikit-learn`, `networkx`, `scipy`) |
+| **Bases de Datos** | SQL, PostgreSQL, DBeaver |
+| **Visualización y BI** | Power BI, Plotly, Seaborn, Matplotlib, Folium |
+| **Hojas de Cálculo** | Microsoft Excel avanzado |
 
+**Competencias clave:** Pricing Strategy, Product Analytics, E-commerce & Re-commerce Analytics, Simulación de Inventario, EDA, Clustering (K-Means), Marketing Analytics y Customer Experience (CX).
 
+---
 
-**Competencias:** análisis exploratorio de datos (EDA), K-Means, marketing analytics, Customer Experience, reporting, dashboards y análisis del comportamiento del cliente.
+## 🚀 Proyectos Destacados
 
-## 🚀 Proyectos
+### 🌍 [Estrategia de Geo-Pricing y Arbitraje Transfronterizo (Europa 2026)](https://github.com/adrianamorchons/analisis_precios_bmw_2026)
+Análisis de dispersión de precios internacionales en 6 mercados europeos (extracción propia de datos) para detectar brechas de arbitraje *cross-border*, evaluar el impacto en márgenes de nuevas normativas y simular modelos de financiación (*TAE/TIN*).
+* **Stack:** `Python` · `Plotly` · `SQL` · `Estadística (IQR)`
 
-### [Análisis de precios de BMW](https://github.com/adrianamorchons/analisis_precios_bmw_2026/blob/main/ANALISIS_BMW_PRECIOS_2026.ipynb)
-Estudio del mercado automovilístico centrado en tendencias, comparativas y comportamiento de precios.
+### 📈 [Estrategia de Pricing, Ciclo de Vida y Re-commerce (1986 – 2026)](https://github.com)
+Estudio de *Product Analytics* sobre 40 años de evolución comercial: análisis de elasticidad precio-rendimiento, estrategias de *premiumización* y modelado predictivo (curva logística) de revalorización y techo de precio en el mercado secundario.
+* **Stack:** `Python` · `PostgreSQL` · `Seaborn` · `Modelado Predictivo`
 
-### [Estudio de movilidad BIKI Valladolid](https://github.com/adrianamorchons/estudio_bicicletas_biki_valladolid)
-Análisis del servicio público de bicicletas para explorar patrones de uso y demanda según horarios y zonas.
+### 🚲 [Optimización de Operaciones, Simulación de Inventario y Viabilidad Financiera](https://github.com/adrianamorchons/estudio_bicicletas_biki_valladolid)
+Análisis *end-to-end* de operaciones y última milla con ingesta de datos en tiempo real vía API (GBFS): segmentación de nodos (`K-Means`), cálculo de stock de seguridad mediante **Simulación de Montecarlo (10.000 escenarios)**, elección discreta (`Logit`) y proyección financiera (`CAPEX/OPEX/Payback`).
+* **Stack:** `Python` · `Scikit-Learn` · `NetworkX` · `Folium (OSRM)` · `Montecarlo`
+
+---
 
 ## 📊 Cómo trabajo
 
-Parto de una pregunta de negocio, exploro y preparo los datos, analizo patrones y comunico los resultados con visualizaciones y conclusiones comprensibles. Mi objetivo es que el análisis ayude a identificar oportunidades y tomar decisiones mejor fundamentadas.
+Parto siempre de una pregunta clave de negocio, construyo y limpio el dataset (APIs, extracción web o fuentes oficiales), aplico rigor estadístico o modelos predictivos y comunico los hallazgos con visualizaciones limpias y accionables para la toma de decisiones.
 
 ## 🌱 Actualmente
 
-Estoy ampliando mi experiencia en análisis avanzado de datos, visualización y automatización de procesos.
+Desarrollando proyectos aplicados al sector **E-commerce y Producto Digital**, profundizando en análisis de sentimiento de clientes (*NLP*), automatización de extracción de datos y pruebas estadísticas.
 
 ## 📫 Contacto
 
-- [LinkedIn](https://www.linkedin.com/in/adrianamorchonsantiago/)
-- [GitHub](https://github.com/adrianamorchons)
+* 💼 [LinkedIn](https://www.linkedin.com/in/adrianamorchonsantiago/)
+* 💻 [GitHub](https://github.com/adrianamorchons)
