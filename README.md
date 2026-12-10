@@ -30,11 +30,11 @@ Analizo datos para entender el comportamiento de clientes, optimizar estrategias
 ## 🚀 Proyectos Destacados
 
 ### 🌍 [Estrategia de Geo-Pricing y Arbitraje Transfronterizo (Europa 2026)](https://github.com/adrianamorchons/analisis_precios_bmw_2026)
-Análisis de dispersión de precios internacionales en 6 mercados europeos (extracción propia de datos) para detectar brechas de arbitraje *cross-border*, evaluar el impacto en márgenes de nuevas normativas y simular modelos de financiación (*TAE/TIN*).
+Análisis de dispersión de precios internacionales del catálogo de BMW en 6 mercados europeos (extracción propia de datos) para detectar brechas de arbitraje *cross-border*, evaluar el impacto en márgenes de nuevas normativas y simular modelos de financiación (*TAE/TIN*).
 * **Stack:** `Python` · `Plotly` · `SQL` · `Estadística (IQR)`
 
 ### 📈 [Estrategia de Pricing, Ciclo de Vida y Re-commerce (1986 – 2026)](https://github.com)
-Estudio de *Product Analytics* sobre 40 años de evolución comercial: análisis de elasticidad precio-rendimiento, estrategias de *premiumización* y modelado predictivo (curva logística) de revalorización y techo de precio en el mercado secundario.
+Estudio de *Product Analytics* sobre 40 años de evolución comercial del BMW M3: análisis de elasticidad precio-rendimiento, estrategias de *premiumización* y modelado predictivo (curva logística) de revalorización y techo de precio en el mercado secundario.
 * **Stack:** `Python` · `PostgreSQL` · `Seaborn` · `Modelado Predictivo`
 
 ### 🚲 [Optimización de Operaciones, Simulación de Inventario y Viabilidad Financiera](https://github.com/adrianamorchons/estudio_bicicletas_biki_valladolid)
