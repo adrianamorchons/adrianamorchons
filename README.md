@@ -29,7 +29,7 @@ Analizo datos para entender el comportamiento de clientes, optimizar estrategias
 
 ## 🚀 Proyectos Destacados
 
-### 🌍 [Estrategia de Geo-Pricing y Arbitraje Transfronterizo (Europa 2026)](https://github.com/adrianamorchons/analisis_precios_bmw_2026)
+### 🌍 [Caso BMW: Estrategia de Geo-Pricing y Arbitraje Transfronterizo (Europa 2026)](https://github.com/adrianamorchons/analisis_precios_bmw_2026)
 Análisis de dispersión de precios internacionales del catálogo de BMW en 6 mercados europeos (extracción propia de datos) para detectar brechas de arbitraje *cross-border*, evaluar el impacto en márgenes de nuevas normativas y simular modelos de financiación (*TAE/TIN*).
 * **Stack:** `Python` · `Plotly` · `SQL` · `Estadística (IQR)`
 
