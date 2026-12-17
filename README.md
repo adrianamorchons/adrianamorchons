@@ -33,7 +33,7 @@ Analizo datos para entender el comportamiento de clientes, optimizar estrategias
 Análisis de dispersión de precios internacionales del catálogo de BMW en 6 mercados europeos (extracción propia de datos) para detectar brechas de arbitraje *cross-border*, evaluar el impacto en márgenes de nuevas normativas y simular modelos de financiación (*TAE/TIN*).
 * **Stack:** `Python` · `Plotly` · `SQL` · `Estadística (IQR)`
 
-### 📈 [Estrategia de Pricing, Ciclo de Vida y Re-commerce (1986 – 2026)](https://github.com)
+### 📈 [Estrategia de Pricing, Ciclo de Vida y Re-commerce del BMW M3 (1986 – 2026)](https://github.com/adrianamorchons/BMW_M3_40thAnniversary)
 Estudio de *Product Analytics* sobre 40 años de evolución comercial del BMW M3: análisis de elasticidad precio-rendimiento, estrategias de *premiumización* y modelado predictivo (curva logística) de revalorización y techo de precio en el mercado secundario.
 * **Stack:** `Python` · `PostgreSQL` · `Seaborn` · `Modelado Predictivo`
 
