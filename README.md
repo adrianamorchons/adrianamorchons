@@ -37,7 +37,7 @@ Análisis de dispersión de precios internacionales del catálogo de BMW en 6 me
 Estudio de *Product Analytics* sobre 40 años de evolución comercial del BMW M3: análisis de elasticidad precio-rendimiento, estrategias de *premiumización* y modelado predictivo (curva logística) de revalorización y techo de precio en el mercado secundario.
 * **Stack:** `Python` · `PostgreSQL` · `Seaborn` · `Modelado Predictivo`
 
-### 🚲 [Optimización de Operaciones, Simulación de Inventario y Viabilidad Financiera](https://github.com/adrianamorchons/estudio_bicicletas_biki_valladolid)
+### 🚲 [Análisis integral y optimización logística de la red BIKI Valladolid](https://github.com/adrianamorchons/estudio_bicicletas_biki_valladolid)
 Análisis *end-to-end* de operaciones y última milla con ingesta de datos en tiempo real vía API (GBFS): segmentación de nodos (`K-Means`), cálculo de stock de seguridad mediante **Simulación de Montecarlo (10.000 escenarios)**, elección discreta (`Logit`) y proyección financiera (`CAPEX/OPEX/Payback`).
 * **Stack:** `Python` · `Scikit-Learn` · `NetworkX` · `Folium (OSRM)` · `Montecarlo`
 
